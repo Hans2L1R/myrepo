@@ -1,2 +1,2 @@
 # myrepo
-Tesrt Github
+Test Github
